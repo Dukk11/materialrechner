@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Materialrechner Pro - Für Heimwerker & Renovierer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2D2D2D',
+            accent: '#E87A2E',
+            wood: '#D4A574',
+            success: '#2D8F4E',
+            warning: '#C4453C',
+            bg: '#F5F0EB',
+          },
+          fontFamily: {
+            display: ['Barlow Condensed', 'sans-serif'],
+            body: ['DM Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'DM Sans', sans-serif; background: #F5F0EB; }
+    .font-display { font-family: 'Barlow Condensed', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .touch-target { min-height: 48px; min-width: 48px; }
+    @media print {
+      header, footer, .no-print, button, nav { display: none !important; }
+      body { background: white !important; }
+      .print-card { box-shadow: none !important; border: 1px solid #ccc !important; }
+    }
+    input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+    .sticky-result { position: sticky; bottom: 0; z-index: 100; }
+  </style>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#E87A2E">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Materialrechner">
+</head>
+<body class="min-h-screen">
+  <div id="app"></div>
+  <script src="app.js"></script>
+</body>
+</html>
